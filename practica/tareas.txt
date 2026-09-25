@@ -1,0 +1,5 @@
+1: despertarme para venir a estudiar
+2: tender mi cama
+3: hacer mi tarea
+4: hacer la cena
+5: jugar jijiji

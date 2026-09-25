@@ -1,0 +1,5 @@
+1: mi ama
+2: mi apa
+3: mi hermana
+4: mis hermanos
+5: mis primas y primos
