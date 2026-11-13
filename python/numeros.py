@@ -1,0 +1,11 @@
+print("=================ostias tio bienvenidos a mi calculadora==============")
+f = input("ingresa el primer número : ")
+l = input("ingresa el segundo número: ")
+f = int(f)
+l = int(l)
+print ("la suma es: ",f +l)
+print ("la resta es: ",f-l)
+print ("la multiplicación es:",f*l)
+print ("la división es:",f/l)
+print ("la potencia es:",f**l)
+
