@@ -8,4 +8,4 @@ print ("la resta es: ",f-l)
 print ("la multiplicación es:",f*l)
 print ("la división es:",f/l)
 print ("la potencia es:",f**l)
-
+print ("=================gracias=============")
